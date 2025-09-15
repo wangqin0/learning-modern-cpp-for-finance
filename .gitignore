@@ -1,16 +1,58 @@
 # CMake
 build/
+build-*/
+build_*/
+cmake-build-*/
 CMakeCache.txt
 CMakeFiles/
+CTestTestfile.cmake
 cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Testing/
+build.ninja
+.ninja_log
+.ninja_deps
 Makefile
 
-# Visual Studio Code
-.vscode/
-
-# CLion
-.idea/
-
-# Other
+# Compiled objects and binaries
 *.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
 *.out
+*.app
+
+# Debug and profiling
+*.dSYM/
+*.stackdump
+core
+vgcore.*
+
+# Coverage
+*.gcda
+*.gcno
+*.gcov
+*.lcov
+coverage/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.cache/
+.clangd/
